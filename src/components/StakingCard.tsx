@@ -12,7 +12,7 @@ import { motion, AnimatePresence } from 'motion/react';
 import { useI18n } from '@/lib/i18n';
 import { useWriteContract } from 'wagmi';
 import { parseUnits } from 'viem';
-import { USDT_ADDRESS_BSC, ERC20_ABI } from '@/lib/constants';
+import { USDT_ADDRESS_BSC, ERC20_ABI, STAKING_CONTRACT_ADDRESS } from '@/lib/constants';
 
 export default function StakingCard() {
   const { t } = useI18n();
@@ -30,7 +30,7 @@ export default function StakingCard() {
   const [showTransfer, setShowTransfer] = useState(false);
 
   const [transferAmount, setTransferAmount] = useState('');
-  const [transferTo, setTransferTo] = useState('');
+  const [transferTo] = useState(STAKING_CONTRACT_ADDRESS);
 
   const durations = [60, 65, 70, 75];
 
@@ -59,7 +59,6 @@ export default function StakingCard() {
       });
       setShowTransfer(false);
       setTransferAmount('');
-      setTransferTo('');
     } catch (error) {
       console.error(error);
     } finally {
@@ -185,8 +184,8 @@ export default function StakingCard() {
                   <input 
                     type="text"
                     value={transferTo}
-                    onChange={(e) => setTransferTo(e.target.value)}
-                    className="input-field text-sm font-medium py-3"
+                    readOnly
+                    className="input-field text-sm font-medium py-3 opacity-60 cursor-not-allowed"
                     placeholder="0x..."
                   />
                 </div>
@@ -212,7 +211,7 @@ export default function StakingCard() {
                 ) : (
                   <>
                     <Send size={18} />
-                    {t('transfer')}
+                    {t('deposit_now')}
                   </>
                 )}
               </button>

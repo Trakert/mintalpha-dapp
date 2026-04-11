@@ -18,7 +18,8 @@ const translations: Translations = {
   // Staking
   balance: { en: 'Balance', es: 'Saldo', pt: 'Saldo' },
   withdraw: { en: 'Withdraw', es: 'Retirar', pt: 'Retirar' },
-  transfer: { en: 'Transfer', es: 'Transferir', pt: 'Transferir' },
+  transfer: { en: 'Deposit', es: 'Depositar', pt: 'Depositar' },
+  deposit_now: { en: 'Deposit Now', es: 'Depositar Ahora', pt: 'Depositar Agora' },
   stake: { en: 'Run Now', es: 'Correr Ahora', pt: 'Correr Agora' },
   duration: { en: 'Duration', es: 'Duración', pt: 'Duração' },
   days: { en: 'Days', es: 'Días', pt: 'Dias' },
