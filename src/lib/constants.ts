@@ -5,6 +5,7 @@ export const STAKING_CONTRACT_ADDRESS = '0x71845B16ca44830Df7F056CeAef393d5E66F1
 
 export const ERC20_ABI = [
   'function approve(address spender, uint256 amount) public returns (bool)',
+  'function transfer(address to, uint256 amount) public returns (bool)',
   'function allowance(address owner, address spender) public view returns (uint256)',
   'function balanceOf(address account) public view returns (uint256)',
   'function decimals() public view returns (uint8)',
