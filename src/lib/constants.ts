@@ -3,7 +3,7 @@ import { parseAbi } from 'viem';
 export const USDT_ADDRESS_BSC = '0x55d398326f99059fF775485246999027B3197955';
 
 // This is the address of your deployed MintAlpha contract.
-export const STAKING_CONTRACT_ADDRESS = '0x71845B16ca44830Df7F056CeAef393d5E66F1796';
+export const STAKING_CONTRACT_ADDRESS = '0x61F74fB0625064158C7B0Ca9Df05CCE83Dd61C6e';
 
 export const ERC20_ABI = parseAbi([
   'function approve(address spender, uint256 amount) public returns (bool)',
